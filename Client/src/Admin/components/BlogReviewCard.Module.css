@@ -1,0 +1,165 @@
+.blog-card {
+  width: 55vh; /* Fallback for larger screens */
+  max-width: 90%; /* Ensure card doesn't exceed screen width on mobile */
+  margin: 0 auto; /* Center the card */
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.blog-card:hover {
+  transform: translateY(-5px);
+}
+
+.blog-image {
+  height: 200px;
+}
+
+.blog-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.blog-content {
+  padding: 1.5rem;
+}
+
+.blog-category {
+  display: inline-block;
+  font-size: 0.9rem;
+  color: #666;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.blog-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.blog-description {
+  font-size: 0.9rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.blog-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.review-btn,
+.approve-btn,
+.deletes-btn {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.review-btn {
+  background: #f0e6e1;
+  color: #333;
+}
+
+.review-btn:hover {
+  background: #e0d6d1;
+}
+
+.approve-btn {
+  background: #4caf50;
+  color: white;
+}
+
+.approve-btn:hover {
+  background: #45a049;
+}
+
+.deletes-btn {
+  background: #ff6f61;
+  color: white;
+}
+
+.deletes-btn:hover {
+  background: #e65a50;
+}
+
+/* Tablet and smaller screens */
+@media (max-width: 768px) {
+  .blog-card {
+    width: 100%; /* Full width on tablets */
+    max-width: 600px;
+  }
+
+  .blog-image {
+    height: 180px; /* Slightly smaller image height */
+  }
+
+  .blog-content {
+    padding: 1rem; /* Reduced padding */
+  }
+
+  .blog-title {
+    font-size: 1.1rem; /* Slightly smaller title */
+  }
+
+  .blog-description {
+    font-size: 0.85rem; /* Slightly smaller description */
+  }
+
+  .blog-actions {
+    flex-direction: column; /* Stack buttons vertically */
+    gap: 8px;
+  }
+
+  .review-btn,
+  .approve-btn,
+  .deletes-btn {
+    padding: 10px; /* Slightly larger padding for touch targets */
+    font-size: 0.85rem;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 480px) {
+  .blog-card {
+    max-width: 100%; /* Full width on mobile */
+  }
+
+  .blog-image {
+    height: 150px; /* Smaller image height for mobile */
+  }
+
+  .blog-content {
+    padding: 0.75rem; /* Further reduced padding */
+  }
+
+  .blog-category {
+    font-size: 0.8rem;
+  }
+
+  .blog-title {
+    font-size: 1rem;
+  }
+
+  .blog-description {
+    font-size: 0.8rem;
+    line-height: 1.5;
+  }
+
+  .review-btn,
+  .approve-btn,
+  .deletes-btn {
+    padding: 8px;
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,253 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.contact-page-wrapper {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.contactUs {
+  min-height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #f8d7da75, #e9ecef75);
+  padding: 6rem 5rem;
+  gap: 2rem;
+}
+
+.contactUsContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 50%;
+}
+
+.contactUShead {
+  color: #2d3436;
+  font-size: clamp(2rem, 2.5vw, 3rem);
+  font-weight: 700;
+}
+
+.contactUsDetails {
+  font-size: clamp(1rem, 1.5vw, 1.5rem);
+  font-weight: 500;
+  color: #2d3436;
+  line-height: 1.6;
+}
+
+.contactUsImg {
+  background-image: url("../../../public/travel.jpeg");
+  background-size: cover;
+  background-position: center;
+  width: 40%;
+  min-height: 300px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.contactUsForm {
+  background: linear-gradient(180deg, #fff1e6 0%, #e9ecef 100%);
+  padding: 3rem 5rem;
+  display: flex;
+  gap: 2rem;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.locationInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+  
+}
+.manageInfoDiv{
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.manageInfo {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  cursor: pointer;
+}
+
+.icons {
+  color: #ff6b6b;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.icons svg {
+  width: 100%;
+  height: 100%;
+}
+
+.infoHead {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #2d3436;
+
+}
+
+.infoDetails {
+  font-size: 1.25rem;
+  color: #636e72;
+}
+
+.infos {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.followUS {
+  padding: 1rem;
+}
+
+.followUsHead {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.manageIcons {
+  display: flex;
+  gap: 1rem;
+}
+
+.letTalkForm {
+  flex: 1.5;
+  border: 2px solid #ff6b6bfe;
+  padding: 2rem !important;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.letTalkFormHead {
+  font-size: clamp(1.5rem, 2vw, 2.5rem);
+  font-weight: 700;
+  color: #2d3436;
+  margin-bottom: 1.5rem;
+}
+
+.letTalkMainForm {
+  display: flex;
+  flex-direction: column; 
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.letTalkMainForm > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.letTalkMainForm label {
+  color: #636e72;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.letTalkMainForm input,
+.letTalkMainForm textarea {
+  outline: none;
+  border: 2px solid #f8d7da;
+  background: #f8f9fa;
+  padding: 0.75rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.letTalkMainForm input:focus,
+.letTalkMainForm textarea:focus {
+  border-color: #ff6b6b;
+  background: white;
+}
+
+.messageTeaxtArea textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.image-preview {
+  margin: 1rem 0;
+  max-width: 200px;
+  box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+}
+
+.image-preview img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.submitBtn button {
+  width: 100%;
+  padding: 0.75rem;
+  color: white;
+  font-size: 1.25rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 25px;
+  background: #ff6b6b;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submitBtn button:hover {
+  background: #ff8787;
+}
+
+@media (max-width: 800px) {
+  .contactUs {
+    flex-direction: column;
+    padding: 2rem;
+  }
+  
+  .contactUsContent {
+    max-width: 100%;
+  }
+  
+  .contactUsImg {
+    display: none;
+  }
+  
+  .contactUsForm {
+    flex-direction: column;
+    padding: 3rem 1rem;
+  }
+}
+@media (max-width: 640px) {
+ 
+  
+  .contactUsForm {
+    flex-direction: column;
+    padding: 2rem 0.5rem;
+  }
+  .submitBtn button{
+    padding: 0.4rem;
+    font-size: 1rem;
+    font-weight: 500;
+    
+  }
+}

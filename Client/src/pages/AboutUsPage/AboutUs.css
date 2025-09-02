@@ -1,0 +1,287 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.about-us-wrapper {
+  margin-top: 4rem;
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+.aboutsUsHeading {
+  background: linear-gradient(135deg, #ff6b6b 0%, #f8d7da 100%);
+  min-height: 40vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 3rem 1rem;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.aboutUshead {
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 700;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.2);
+}
+
+.aboutsUsContent {
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  font-weight: 500;
+  max-width: 800px;
+}
+
+.aboutsUsContainer {
+  padding: 4rem 5%;
+  display: flex;
+  flex-direction: column;
+  gap: 5rem;
+  background: linear-gradient(114deg, #f5e6da 0%, #e3d5c9 100%);
+}
+
+.ourStory, .ourMission, .whatWeCover, .meetOurTeam, .joinCommunity {
+  background: white;
+  border-radius: 20px;
+  padding: 3rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  overflow: hidden;
+}
+
+.ourStory {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.ourStoryContent {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ourStory h2, .coverHead, .missionHead, .teamHead, .joinHead {
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  font-weight: 700;
+  color: #2d3436;
+}
+
+.explanation, .missionContent, .coverItem p, .joinText {
+  font-size: 1rem;
+  color: #636e72;
+  line-height: 1.6;
+}
+
+.storyImg {
+  background: url("https://images.unsplash.com/photo-1521336575822-6da63fb45455?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80") center/cover no-repeat;
+  border-radius: 15px;
+  min-height: 350px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.ourMission {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+  text-align: center;
+}
+
+.missionImg {
+  background: url("https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80") center/cover no-repeat;
+  border-radius: 15px;
+  min-height: 300px;
+}
+
+.missionContent {
+  max-width: 500px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+}
+
+.whatWeCover {
+  padding: 3rem 2rem;
+}
+
+.coverContent {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.coverList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.coverItem {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.coverItem:hover {
+  background: #f1f3f5;
+}
+
+.coverItemImg {
+  width: 80px;
+  height: 80px;
+  background: center/cover no-repeat;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.coverItem h3 {
+  font-size: 1.25rem;
+  color: #ff6b6b;
+  margin-bottom: 0.5rem;
+}
+
+.meetOurTeam {
+  text-align: center;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.teamCard {
+  background: #f8d7da;
+  border-radius: 15px;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.teamImg {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: 0 auto 1rem;
+  background: center/cover no-repeat;
+  border: 3px solid #ff6b6b;
+}
+
+.teamInfo h3 {
+  font-size: 1.25rem;
+  color: #2d3436;
+}
+
+.teamInfo p {
+  font-size: 0.95rem;
+  color: #343a40;
+}
+
+.joinCommunity {
+  text-align: center;
+  position: relative;
+}
+
+.joinActions {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.subscribeBtn {
+  background: #ff6b6b;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 30px;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.subscribeBtn:hover {
+  background: #ff8787;
+}
+
+.socialLinks {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.socialLinks a {
+  color: #ff6b6b;
+  font-size: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.socialLinks a:hover {
+  color: #ff8787;
+  transform: scale(1.2);
+}
+
+@media (max-width: 1024px) {
+  .ourStory, .ourMission {
+    grid-template-columns: 1fr;
+  }
+  
+  .storyImg, .missionImg {
+    min-height: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  .aboutsUsContainer {
+    padding: 2rem 5%;
+    gap: 3rem;
+  }
+  
+  .ourStory, .ourMission, .whatWeCover, .meetOurTeam, .joinCommunity {
+    padding: 2rem;
+  }
+  
+  .aboutsUsHeading {
+    min-height: 30vh;
+    padding: 2rem 1rem;
+  }
+  
+  .coverList {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .teamGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .coverItem {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .coverItemImg {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto;
+  }
+  
+  .joinActions {
+    gap: 1rem;
+  }
+  
+  .socialLinks a {
+    font-size: 1.25rem;
+  }
+}

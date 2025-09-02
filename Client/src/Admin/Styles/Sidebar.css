@@ -1,0 +1,144 @@
+.admin-layout {
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.sidebar {
+  background-color: rgba(44, 62, 80, 0.9);
+  color: white;
+  transition: width 0.3s ease;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Default state for larger screens: open */
+.sidebar {
+  width: 250px; /* Matches .open width */
+}
+
+/* Open state */
+.sidebar.open {
+  width: 250px;
+}
+
+/* Closed state */
+.sidebar.closed {
+  width: 60px;
+}
+
+/* On smaller screens, default to closed */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 50px; /* Matches .closed width for mobile */
+  }
+
+  .sidebar.open {
+    width: 200px;
+  }
+
+  .sidebar.closed {
+    width: 50px;
+  }
+}
+
+.toggle-btn {
+  background-color: rgba(44, 62, 80, 0.9);
+  border: none;
+  color: white;
+  font-size: 24px;
+  padding: 15px;
+  cursor: pointer;
+  width: 100%;
+  text-align: left;
+  transition: background-color 0.2s ease;
+}
+
+.toggle-content {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.toggle-text {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.toggle-btn:hover {
+  background-color: rgba(52, 73, 94, 0.9);
+}
+
+.menu-icon {
+  font-size: 1.5rem;
+  vertical-align: middle;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 0;
+}
+
+.sidebar.closed .sidebar-nav {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.sidebar-link {
+  color: white;
+  text-decoration: none;
+  padding: 15px 20px;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: transparent;
+}
+
+.sidebar-link:hover {
+  background-color: #e6f0ee;
+  color: #2c3e50;
+}
+
+.sidebar.closed .sidebar-link span:not(.sidebar-icon) {
+  display: none;
+}
+
+.sidebar-icon {
+  font-size: 1.2rem;
+  color: inherit;
+  flex-shrink: 0;
+}
+
+.ml-2 {
+  margin-left: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .toggle-btn {
+    padding: 10px;
+  }
+
+  .toggle-content {
+    gap: 8px;
+  }
+
+  .toggle-text {
+    font-size: 14px;
+  }
+
+  .sidebar-link {
+    padding: 12px 15px;
+  }
+
+  .sidebar.closed .sidebar-link span:not(.sidebar-icon) {
+    display: none;
+  }
+
+  .main-content {
+    width: 100%;
+  }
+}

@@ -1,0 +1,39 @@
+.btn_container {
+    position: relative;
+    display: inline-block;
+}
+
+.btn {
+    cursor: pointer;
+    position: relative;
+    padding: 4px 20px;
+    /* border: 2px solid #fe6a6a6e; */
+    border-radius: 10px;
+    color: #fff;
+    background: transparent;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hover_div {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    z-index: -999;
+    /* background-color: #FF6B6B;   */
+    transform: translateX(-100%);
+    transition: transform 0.4s ease-in-out;
+}
+
+.btn:hover .hover_div {
+    transform: translateX(0);
+}
+
+.active{
+    color:#FE6A6B ;
+}
